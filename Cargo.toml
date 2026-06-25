@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "guessing_game",
+    "hello_cargo",
+    "kv_store",
+    "ledger_lite",
+]
+resolver = "2"
